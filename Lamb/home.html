@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board Games With the Lambs</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Notable&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="home.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="home.html" class="logo-link">
+        <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+      </a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="catalogue.html">Game Catalogue</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <section class="hero-schedule-section" aria-label="Weekly Mini Schedule">
+      <picture class="hero-bg-picture">
+        <source media="(max-width: 768px)" srcset="files/mini-calendar-background-mobile.jpg">
+        <img src="files/mini-calendar-background.jpg" alt="Weekly mini schedule and board games" class="hero-bg-img">
+      </picture>
+
+      <div class="container">
+        <div class="mini-schedule-grid" id="mini-schedule">
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Mon</span>
+              <span class="day-date">16</span>
+            </div>
+            <div class="day-events"></div>
+          </div>
+
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Tue</span>
+              <span class="day-date">17</span>
+            </div>
+            <div class="day-events">
+              <button type="button" class="event-card" 
+                      data-title="Board Games!" 
+                      data-time="7:00 PM - 10:00 PM" 
+                      data-location="MC 386">
+                <span class="event-title">Board Games!</span>
+                <span class="event-time">7:00 PM</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Wed</span>
+              <span class="day-date">18</span>
+            </div>
+            <div class="day-events"></div>
+          </div>
+
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Thu</span>
+              <span class="day-date">19</span>
+            </div>
+            <div class="day-events"></div>
+          </div>
+
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Fri</span>
+              <span class="day-date">20</span>
+            </div>
+            <div class="day-events"></div>
+          </div>
+
+          <div class="day-column">
+            <div class="day-header">
+              <span class="day-name">Sat</span>
+              <span class="day-date">21</span>
+            </div>
+            <div class="day-events">
+              <button type="button" class="event-card" 
+                      data-title="MTG Commander" 
+                      data-time="3:00 PM" 
+                      data-location="MC 386">
+                <span class="event-title">MTG Commander</span>
+                <span class="event-time">3:00 PM</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="info-section">
+      <div class="container info-grid">
+        <div class="info-column">
+          <div class="info-block">
+            <h2>Tuesday Board Games</h2>
+            <p>Tuesday board games happen almost every that week school is in session and some other weeks as well! Check the schedule above or the <a href="schedule.html">master schedule</a> to see when we will be meeting!</p>
+            <p>Tuesday board games start at 7:00 PM and go until 9 or 10. There are always a variety of board or card games available to play, people to play with, and people who can teach you how to play. We also provide fresh homemade bread and butter as a snack!</p>
+            <p>Everyone is welcome! Please stop by sometime and bring a friend!</p>
+          </div>
+
+          <div class="info-block invite-block">
+            <h2>Want to Invite Someone?</h2>
+            <p>Download our <a href="files/digital-invite.png" download>digital invite</a> or <a href="files/qr-code.png" download>QR code</a>.</p>
+          </div>
+        </div>
+        <div class="info-column">
+          <div class="info-block">
+            <h2>MTG</h2>
+            <p>We will sometimes host MTG nights. They are not on a consistent schedule, so check the <a href="schedule.html">master schedule</a> to find out when the next one is!</p>
+            <p>We do a variety of styles including commander, draft, cube drafts, two-headed giant, and standard.</p>
+            <p>Decks, playmats and dice are always available to borrow. Food is often but not always provided.</p>
+          </div>
+
+          <div class="info-block mtg-form-block">
+            <h2>Want to Play a Specific Type of MTG?</h2>
+            <form id="mtg-request-form" action="#" method="post">
+              <label for="mtg-style-input">Let us know below:</label>
+              <textarea id="mtg-style-input" name="mtg-style" rows="4" placeholder="e.g., Pauper, Modern, Planechase Commander..."></textarea>
+              <div class="form-actions">
+                <button type="submit" class="btn-submit">Submit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="map-section" aria-labelledby="map-heading">
+      <img src="files/mc-map.png" alt="Map of the Manwaring Center showing room MC 386" class="map-bg-img">
+      
+      <div class="container map-overlay-container">
+        <div class="map-callout">
+          <h2 id="map-heading">Where to find MC 386:</h2>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="home.html" class="logo-link">
+          <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+        </a>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <ul>
+            <li><a href="#top">Jump to Top</a></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="catalogue.html">Game Catalogue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Board Games With the Lambs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="event-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close popup">&times;</button>
+      <h3 id="modal-title">Event Name</h3>
+      <p><strong>Time:</strong> <span id="modal-time"></span></p>
+      <p><strong>Location:</strong> <span id="modal-location"></span></p>
+    </div>
+  </div>
+
+  <script src="js/schedule-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
