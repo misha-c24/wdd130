@@ -1,11 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board Game Catalogue | Board Games With the Lambs</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Notable&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="catalogue.css">
 </head>
-<body>
-    
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="home.html" class="logo-link">
+        <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+      </a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="catalogue.html" class="active">Game Catalogue</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalogue-banner" aria-label="Page Heading">
+      <div class="container">
+        <h1>Board Game Catalogue</h1>
+      </div>
+    </section>
+
+    <section class="catalogue-section" aria-label="Games Gallery">
+      <div class="container">
+        <div class="catalogue-grid" id="catalogue-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="home.html" class="logo-link">
+          <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+        </a>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <ul>
+            <li><a href="#top">Jump to Top</a></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="catalogue.html">Game Catalogue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Board Games With the Lambs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="game-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="game-modal-title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="game-modal-close" aria-label="Close popup">&times;</button>
+      <img id="game-modal-img" src="" alt="" class="modal-game-img">
+      <h2 id="game-modal-title">Game Name</h2>
+      <p><strong>Players:</strong> <span id="game-modal-players"></span></p>
+      <p><strong>Time:</strong> <span id="game-modal-time"></span></p>
+      <p><strong>Difficulty:</strong> <span id="game-modal-difficulty"></span></p>
+      <p id="game-modal-desc"></p>
+      <div class="request-box">
+        <p id="game-modal-prompt">Do you want us to bring this to the next Tuesday board games?</p>
+        <div class="modal-actions">
+          <button type="button" class="btn-yes" id="game-modal-yes-btn">Yes</button>
+        </div>
+        <p id="game-modal-status" class="request-status" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/catalogue.js"></script>
 </body>
 </html>

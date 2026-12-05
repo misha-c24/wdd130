@@ -145,7 +145,7 @@ a:hover {
   border-bottom: 1px solid var(--color-accent-1);
   padding: 0.65rem 0.5rem;
   text-align: center;
-  color: var(--color-accent-1);
+  color: var(--color-primary);
   font-weight: 700;
 }
 
@@ -168,7 +168,7 @@ a:hover {
 }
 
 .event-card {
-  background-color: var(--color-accent-2);
+  background-color: var(--color-secondary);
   border: 2px solid var(--color-accent-1);
   border-radius: 6px;
   padding: 0.65rem 0.5rem;
@@ -179,16 +179,20 @@ a:hover {
 }
 
 .event-card:hover {
-  background-color: var(--color-secondary);
+  background-color: var(--color-accent-2);
   transform: translateY(-2px);
 }
 
 .event-title {
   display: block;
   font-weight: 700;
-  color: var(--color-accent-1);
+  color: var(--color-primary);
   font-size: 0.95rem;
   margin-bottom: 0.25rem;
+}
+
+.event-card:hover .event-title {
+  color: var(--color-primary);
 }
 
 .event-time {

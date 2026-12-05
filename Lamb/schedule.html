@@ -1,11 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule | Board Games With the Lambs</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Notable&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="schedule.css">
 </head>
-<body>
-    
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="home.html" class="logo-link">
+        <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+      </a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="schedule.html" class="active">Schedule</a></li>
+          <li><a href="catalogue.html">Game Catalogue</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="calendar-section" aria-label="Monthly Event Schedule">
+      <div class="container">
+        <div class="calendar-toolbar">
+          <button type="button" class="month-nav-btn" id="prev-month-btn" aria-label="Previous month">&lt;</button>
+          <h1 id="calendar-month-title">November 2026</h1>
+          <button type="button" class="month-nav-btn" id="next-month-btn" aria-label="Next month">&gt;</button>
+        </div>
+
+        <div class="calendar-weekdays" aria-hidden="true">
+          <div class="weekday-cell sunday-label">Sun</div>
+          <div class="weekday-cell">Mon</div>
+          <div class="weekday-cell">Tue</div>
+          <div class="weekday-cell">Wed</div>
+          <div class="weekday-cell">Thu</div>
+          <div class="weekday-cell">Fri</div>
+          <div class="weekday-cell">Sat</div>
+        </div>
+
+        <div class="calendar-grid" id="calendar-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="home.html" class="logo-link">
+          <img src="files/logo.png" alt="Board Game Night Logo" class="site-logo">
+        </a>
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <ul>
+            <li><a href="#top">Jump to Top</a></li>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="catalogue.html">Game Catalogue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Board Games With the Lambs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="schedule-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="sched-modal-title" hidden>
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="sched-modal-close" aria-label="Close popup">&times;</button>
+      <h2 id="sched-modal-title">Event Name</h2>
+      <p><strong>Time:</strong> <span id="sched-modal-time"></span></p>
+      <p><strong>Location:</strong> <span id="sched-modal-location"></span></p>
+      <p><strong>RSVPs:</strong> <span id="sched-modal-rsvps"></span></p>
+      <p id="sched-modal-mtg-wrap" hidden><strong>What to Bring (MTG):</strong> <span id="sched-modal-mtg-info"></span></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-rsvp" id="modal-rsvp-btn">RSVP</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/schedule-data.js"></script>
+  <script src="js/schedule.js"></script>
 </body>
 </html>
